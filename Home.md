@@ -13,4 +13,4 @@ Go to Steam, go to Rec Room's file location, rename the folder Rec Room is in to
 ### If the server isn't responding at all (error code summer)
 If the server isn't doing anything (check the server window) after opening a build, try ensuring the window title does not have "Select" in it, if it does, press enter on the server and see if it fixes it, if it doesn't fix it, make sure you opened a build that is patched for RebornRec and not any other server.
 
-### If none of these answered whatever question you have, consider going to the Discord server and make a post in #help explaining exactly what is going on, or searching if your question was answered already.
+**If none of these answered whatever question you have, consider going to the Discord server and make a post in #help explaining exactly what is going on, or searching if your question was answered already.**
